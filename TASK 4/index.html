@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- iPod Visual -->
+  <div class="ipod-visual" id="ipod-visual" style="cursor:pointer;">
+    <img src="ipod.png" alt="iPod" style="width:320px; display:block; margin:0 auto 24px auto; box-shadow:0 4px 32px rgba(0,0,0,0.25); border-radius:32px;">
+  </div>
+  <div class="music-player">
+    <div class="now-playing">
+      <span id="song-title">Song Title</span> - <span id="song-artist">Artist</span>
+    </div>
+    <audio id="audio" src="" preload="metadata"></audio>
+    <div class="controls">
+      <button id="prev">⏮️</button>
+      <button id="play">▶️</button>
+      <button id="pause" style="display:none;">⏸️</button>
+      <button id="next">⏭️</button>
+    </div>
+    <div class="progress-container">
+      <span id="current-time">0:00</span>
+      <input type="range" id="progress" value="0" min="0" max="100">
+      <span id="duration">0:00</span>
+    </div>
+    <div class="volume-container">
+      <span>🔊</span>
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+    </div>
+    <div class="playlist" id="playlist"></div>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function() {
+      var ipod = document.getElementById('ipod-visual');
+      if (ipod) {
+        ipod.addEventListener('click', function() {
+          var win = window.open('https://yug-ipod.vercel.app/', '_blank');
+          if (!win || win.closed || typeof win.closed == 'undefined') {
+            // If popup blocked, fallback to same tab
+            window.location.href = 'https://yug-ipod.vercel.app/';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

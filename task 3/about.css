@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f8fafc;
+  color: #19213a;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 48px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+.nav-links a.active, .nav-links a:hover {
+  color: #2563eb;
+}
+.about-section {
+  max-width: 1200px;
+  margin: 48px auto 0 auto;
+  padding: 0 24px;
+}
+.about-title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  margin-top: 0;
+}
+.about-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #2563eb;
+  margin: 12px auto 0 auto;
+  border-radius: 2px;
+}
+.about-container {
+  display: flex;
+  gap: 48px;
+  margin-top: 32px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.about-avatar {
+  flex: 1 1 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 340px;
+}
+.about-content {
+  flex: 2 1 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  justify-content: center;
+}
+.about-content p {
+  font-size: 1.13rem;
+  color: #2d3142;
+  margin: 0 0 10px 0;
+}
+.about-highlights {
+  display: flex;
+  gap: 32px;
+  margin-top: 24px;
+}
+.highlight-box {
+  background: #e3edff;
+  border-radius: 12px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 180px;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.04);
+}
+.highlight-icon {
+  font-size: 2rem;
+  color: #2563eb;
+  background: #f1f6ff;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+  }
+  .about-avatar {
+    min-width: 0;
+  }
+}
